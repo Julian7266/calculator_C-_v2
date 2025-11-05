@@ -1,0 +1,11 @@
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator(Lesson_14_Csharp).csproj.AssemblyReference.cache
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator(Lesson_14_Csharp).csproj.SuggestedBindingRedirects.cache
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator_Lesson_14_Csharp_.Form1.resources
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator_Lesson_14_Csharp_.Properties.Resources.resources
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator(Lesson_14_Csharp).csproj.GenerateResource.cache
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator(Lesson_14_Csharp).csproj.CoreCompileInputs.cache
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\bin\Debug\Calculator(Lesson_14_Csharp).exe.config
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\bin\Debug\Calculator(Lesson_14_Csharp).exe
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\bin\Debug\Calculator(Lesson_14_Csharp).pdb
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator(Lesson_14_Csharp).exe
+E:\Calculator(Lesson_14_Csharp)\Calculator(Lesson_14_Csharp)\obj\Debug\Calculator(Lesson_14_Csharp).pdb
